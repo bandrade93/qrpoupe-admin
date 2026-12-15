@@ -1,0 +1,14 @@
+@import '/vendor/filament/filament/resources/css/theme.css';
+
+:root {
+    --sidebar-bg: #111827;
+    --sidebar-text: #F9FAFB;
+    --sidebar-text-secondary: #9CA3AF;
+    --body-bg: #F8F9FA;
+    --card-bg: #FFFFFF;
+    --border-color: #E5E7EB;
+    --text-heading: #111827;
+    --text-body: #374151;
+    --text-muted: #6B7280;
+    --text-disabled: #9CA3AF;
+}
